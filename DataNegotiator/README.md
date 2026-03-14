@@ -23,10 +23,25 @@ DataNegotiator
 To get started with DataNegotiator, clone the repository and install the necessary dependencies:
 
 ```bash
-git clone <repository-url>
-cd DataNegotiator
+git clone https://github.com/developer-dev404/dm_square.git
+cd dm_square
 npm install
 ```
+
+Create a `.env` file (never commit it):
+
+```env
+RPC_URL=https://api.avax-test.network/ext/bc/C/rpc
+PRIVATE_KEY=0xYOUR_PRIVATE_KEY_HERE
+SELLER_ADDRESS=0xSELLER_ADDRESS_HERE
+CONTRACT_ADDRESS=0xDATA_MARKET_CONTRACT_ADDRESS
+
+GROQ_API_KEY=YOUR_GROQ_API_KEY_HERE
+GROQ_MODEL=llama-3.1-8b-instant
+GROQ_URL=https://api.groq.com/openai/v1
+```
+
+
 
 ## Usage
 
